@@ -1,0 +1,10 @@
+{
+    "dataset": "Kaggle Financial Distress",
+    "records": 3672,
+    "companies": 422,
+    "features": 83,
+    "distress_rule": "Financial Distress <= -0.50",
+    "split": "70% train / 30% test by company groups",
+    "training_records": 2518,
+    "testing_records": 1154
+}
